@@ -66,4 +66,6 @@ MyPortfolio/
 
 This portfolio website demonstrates my understanding of HTML, CSS, and JavaScript. It presents my academic information and projects in a simple, organized, and interactive format.
 
+Name: Ermyas Basaznew  ID:WOUR/0239/17
+
 https://jeremxy.github.io/Ermyas-Personal-Portfolio/
